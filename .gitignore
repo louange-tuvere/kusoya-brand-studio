@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+_icons/
+*_preview.png
+*_pv-*.png
+.DS_Store
